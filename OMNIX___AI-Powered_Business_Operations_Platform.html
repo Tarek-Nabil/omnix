@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OMNIX | AI-Powered Business Operations Platform</title>
+<meta name="claude:search" content="A dark landing page for OMNIX, a proposed AI business operations platform still in feasibility and design. It has a sample dashboard, modules, industry tabs, a workflow, a roadmap and a partnership inquiry form.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0B0F19;--card:rgba(148,163,184,.07);--line:rgba(148,163,184,.18);--tx:#F1F5F9;--mu:#9AA8BF;--in:#6366F1;--cy:#06B6D4;--warn:#FBBF24;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--bg) linear-gradient(var(--line) 0 0) 0 0/0 0;color:var(--tx);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(148,163,184,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.06) 1px,transparent 1px);background-size:48px 48px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2}
+h1{font-size:clamp(2.1rem,5.4vw,3.8rem);letter-spacing:-.03em}
+h2{font-size:clamp(1.6rem,3.4vw,2.4rem);margin-bottom:12px}
+h3{font-size:1.05rem;margin-bottom:6px}
+p,.mu,li{color:var(--mu)}
+a{color:inherit;text-decoration:none}
+.w{max-width:1120px;margin:auto;padding:0 20px}
+section{padding:80px 0}
+.lead{max-width:65ch;margin-bottom:32px}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;backdrop-filter:blur(12px)}
+.g>.c{transition:border-color .2s,transform .2s}.g>.c:hover{border-color:var(--cy);transform:translateY(-3px)}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:10;background:rgba(11,15,25,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--bg);z-index:11}
+nav{display:flex;align-items:center;gap:22px;height:66px}
+.logo{display:flex;align-items:center;gap:8px;font:700 1.25rem Sora,system-ui;margin-right:auto}
+#menu{display:flex;gap:22px;font-size:.92rem}#menu a:hover{color:var(--cy)}
+.btn{display:inline-block;background:var(--in);color:#fff;border:1px solid var(--in);border-radius:10px;padding:10px 18px;font:600 .95rem "IBM Plex Sans",system-ui;cursor:pointer;transition:filter .2s}
+.btn:hover{filter:brightness(1.15)}.ghost{background:transparent;border-color:var(--line)}
+#burger{display:none}
+:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+svg.i{width:26px;height:26px;fill:none;stroke:var(--cy);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.hero{text-align:center;padding-top:64px}
+.badge{display:inline-block;border:1px solid var(--cy);color:var(--cy);border-radius:99px;padding:4px 14px;font-size:.85rem;margin-bottom:22px}
+.hero h1{max-width:18ch;margin:0 auto 18px}
+.hero>p{max-width:66ch;margin:0 auto 26px}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+#dash{text-align:left;margin-top:44px;box-shadow:0 30px 80px -30px rgba(99,102,241,.55)}
+.bar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{background:transparent;color:var(--mu);border:1px solid var(--line);border-radius:99px;padding:7px 15px;cursor:pointer;font:inherit;font-size:.9rem}
+.tab[aria-pressed=true]{background:var(--in);border-color:var(--in);color:#fff}
+.k{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.k div,.panel{border:1px solid var(--line);border-radius:12px;padding:14px;background:rgba(11,15,25,.6)}
+.k b{display:block;font:700 1.7rem Sora,system-ui}.k span{font-size:.82rem;color:var(--mu)}
+.split{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin-top:12px}
+#chart{width:100%;height:140px}
+.al{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);color:var(--tx);padding:9px 0;font:inherit;font-size:.85rem;cursor:pointer}
+ul{padding-left:18px}
+.old{border-color:rgba(251,191,36,.35)}.new{border-color:var(--cy)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+details summary{cursor:pointer;color:var(--cy);margin-top:12px;font-size:.9rem}details ul{margin-top:8px;font-size:.92rem}
+ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
+ol li{counter-increment:s;border-top:2px solid var(--in);padding-top:14px;font-size:.92rem}
+ol li h3{color:var(--tx)}ol li h3::before{content:counter(s) ". ";color:var(--cy)}
+ol li.on{border-color:var(--cy)}
+.loop{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:16px}
+.loop button{flex:1 1 170px}
+.pill{border:1px solid var(--line);border-radius:99px;padding:6px 14px;background:var(--card);font-size:.9rem}
+label{display:block;font-size:.88rem;margin-bottom:12px}
+input,select,textarea{width:100%;margin-top:4px;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit}
+#done{color:var(--cy);margin-top:12px}
+footer{border-top:1px solid var(--line);padding:40px 0;font-size:.9rem}
+.js .r{opacity:0;transform:translateY(20px);transition:.6s}.js .r.in{opacity:1;transform:none}
+@media(max-width:900px){
+#burger{display:block}.cta{display:none}
+#menu{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;background:var(--bg);padding:20px;border-bottom:1px solid var(--line)}#menu.open{display:flex}
+.k{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}ol{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><nav class="w" aria-label="Main">
+<a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="12" stroke="#6366F1" stroke-width="4"/><path d="M9 9l14 14M23 9L9 23" stroke="#06B6D4" stroke-width="2.5"/></svg>OMNIX</a>
+<div id="menu"><a href="#about">About</a><a href="#modules">Modules</a><a href="#industries">Industries</a><a href="#how">How It Works</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a></div>
+<a class="btn cta" href="#contact">Partner With Us</a>
+<button class="btn ghost" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+</nav></header>
+<main id="top">
+<section class="hero w">
+<span class="badge">In Feasibility &amp; System Design Phase</span>
+<h1>OMNIX — One Platform. Every Operation. Smarter Decisions.</h1>
+<p>A proposed platform designed to connect, monitor, analyze and optimize business operations using AI, Computer Vision, Predictive Analytics and IoT.</p>
+<div class="row"><a class="btn" href="#modules">Explore the Platform</a><a class="btn ghost" href="#contact">Request Early Access / Partnership</a></div>
+<div class="c" id="dash">
+<div class="bar"><div><h3>Central Management Dashboard</h3><span class="mu">Concept preview with sample data</span></div><div class="tabs" id="period"><button class="tab" aria-pressed="true">Today</button><button class="tab" aria-pressed="false">This week</button><button class="tab" aria-pressed="false">This month</button></div></div>
+<div class="k"><div><b id="k0"></b><span>Inventory accuracy</span></div><div><b id="k1" style="color:var(--warn)"></b><span>Discrepancy alerts</span></div><div><b id="k2"></b><span>Production efficiency</span></div><div><b id="k3" style="color:var(--cy)"></b><span>Revenue</span></div></div>
+<div class="split"><div class="panel"><span class="mu">Revenue trend</span><svg id="chart" viewBox="0 0 300 100" preserveAspectRatio="none" role="img" aria-label="Sample revenue trend"><path id="line" fill="none" stroke="#06B6D4" stroke-width="2.5"/></svg></div>
+<div class="panel"><span class="mu">Alerts (select for detail)</span><button class="al" data-d="Sales imply 18 kg used; stock count shows 21 kg gone. Suggested: verify portions and waste log.">Cheese usage above expected</button><button class="al" data-d="Stock may run out in about 2 days. Suggested: review a replenishment order.">Flour running low</button><button class="al" data-d="Camera counted 476 units; record says 500. Suggested: recheck batch.">Line 2 count mismatch</button><p id="alert" aria-live="polite" style="font-size:.85rem"></p></div></div>
+</div>
+</section>
+
+<section id="about" class="w r">
+<h2>The problem and our proposed solution</h2>
+<p class="lead">Businesses often learn about losses after the fact. OMNIX is envisioned as one connected system that surfaces them sooner.</p>
+<div class="c">
+<div class="vs"><h3 style="color:var(--warn)">Today</h3><h3 style="color:var(--cy)">With OMNIX (proposed)</h3></div>
+<div class="vs"><p>Disconnected systems</p><p>A unified AI ecosystem</p></div>
+<div class="vs"><p>Manual processes</p><p>Automated data capture</p></div>
+<div class="vs"><p>Inaccurate consumption records</p><p>Theoretical and actual usage compared</p></div>
+<div class="vs"><p>Waste found too late</p><p>Early anomaly and waste alerts</p></div>
+<div class="vs"><p>Delayed reports</p><p>A live management dashboard</p></div>
+</div>
+</section>
+
+<section id="modules" class="w r">
+<h2>Core platform modules</h2>
+<p class="lead">Six planned modules that share the same data.</p>
+<div class="g" id="mods"></div>
+</section>
+
+<section id="industries" class="w r">
+<h2>Built around your industry</h2>
+<p class="lead">Choose a sector to see how OMNIX is intended to help.</p>
+<div class="tabs" id="ind"></div>
+<div class="c" id="indp" aria-live="polite" style="margin-top:16px"></div>
+</section>
+
+<section id="how" class="w r">
+<h2>How OMNIX works</h2>
+<p class="lead">From raw signals to decisions in five steps.</p>
+<ol>
+<li><h3>Data collection</h3>POS, cameras, IoT sensors and business records.</li>
+<li><h3>Data integration</h3>Everything joins one unified environment.</li>
+<li><h3>AI processing</h3>Computer vision, machine learning and anomaly detection.</li>
+<li><h3>Intelligent insights</h3>Findings become explanations and recommendations.</li>
+<li><h3>Management dashboard</h3>Managers review, decide and act.</li>
+</ol>
+</section>
+
+<section id="different" class="w r">
+<h2>What makes OMNIX different</h2>
+<p class="lead">It is designed to check departments against each other. Select a record to see the question it helps answer.</p>
+<div class="loop" id="loop"></div>
+<div class="c" id="loopp" aria-live="polite" style="text-align:center"></div>
+</section>
+
+<section class="w r">
+<h2>Technology and business model</h2>
+<p class="lead">The planned technology stack:</p>
+<div class="tabs" style="margin-bottom:28px"><span class="pill">AI / Machine Learning</span><span class="pill">Computer Vision</span><span class="pill">IoT</span><span class="pill">Cloud</span><span class="pill">Business Intelligence</span><span class="pill">APIs</span></div>
+<p class="lead">Potential SaaS revenue streams under study:</p>
+<div class="tabs"><span class="pill">Subscriptions</span><span class="pill">Enterprise licensing</span><span class="pill">Setup and integration</span><span class="pill">AI add-ons</span><span class="pill">Industry modules</span></div>
+</section>
+
+<section id="roadmap" class="w r">
+<h2>Development roadmap</h2>
+<p class="lead">We are in Phase 1, with system design as the current focus.</p>
+<ol>
+<li class="on"><h3>Research and feasibility</h3><b style="color:var(--cy)">Current active phase</b></li>
+<li class="on"><h3>System design</h3><b style="color:var(--cy)">Current focus</b></li>
+<li><h3>Prototype development</h3>Upcoming</li>
+<li><h3>Pilot testing</h3>Upcoming</li>
+<li><h3>Expansion</h3>Upcoming</li>
+</ol>
+</section>
+
+<section id="contact" class="w r">
+<div class="g">
+<div><h2>Vision</h2><p class="lead">A world where every business can see its whole operation clearly and decide with confidence.</p><h2>Mission</h2><p class="lead">To unite operational data and responsible AI in one accessible platform that reduces waste and supports the people who run businesses.</p><p>Investors, business owners and partners: help shape OMNIX while it is being designed.</p></div>
+<form class="c" id="f">
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Role<select name="role" required><option value="">Choose your role</option><option>Business owner</option><option>Investor</option><option>Technology partner</option><option>Other</option></select></label>
+<label>Message<textarea name="msg" rows="4" required></textarea></label>
+<button type="button" class="btn" id="send">Send inquiry</button>
+<p id="done" role="status"></p>
+</form>
+</div>
+</section>
+</main>
+<footer><div class="w"><b>OMNIX</b><p>One Platform. Every Operation. Smarter Decisions.</p>
+<div class="row" style="justify-content:flex-start;margin:14px 0"><a href="#about">About</a><a href="#modules">Modules</a><a href="#industries">Industries</a><a href="#how">How It Works</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a></div>
+<p>OMNIX is in its research and design phase. Features described here are proposed and not yet commercially available. All dashboard figures are illustrative.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+function tabs(box,fn){const b=[...box.children];b.forEach((x,i)=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));fn(i)})}
+const data=[['96.4%','3','87%','$4.2k','M0 80L50 70L100 75L150 45L200 55L250 30L300 20'],['95.1%','11','84%','$28.7k','M0 60L50 72L100 48L150 55L200 35L250 40L300 15'],['94.8%','37','82%','$121k','M0 85L50 65L100 68L150 50L200 38L250 42L300 22']];
+function period(i){data[i].slice(0,4).forEach((v,n)=>$('#k'+n).textContent=v);$('#line').setAttribute('d',data[i][4])}
+tabs($('#period'),period);period(0);
+all('.al').forEach(b=>b.onclick=()=>$('#alert').textContent=b.dataset.d);
+const mods=[
+['AI Computer Vision','Turns camera views into operational data.','M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 100 6 3 3 0 000-6z',['Object counting','Production monitoring','Visual-to-data validation']],
+['Intelligent Inventory Management','Keeps stock records close to reality.','M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8',['Raw and finished stock','Theoretical vs. actual usage','Low-stock alerts']],
+['Operations &amp; Production','Shows where work is slowing down.','M3 21V10l6 4v-4l6 4V3h6v18z',['Order tracking','Bottleneck detection','Efficiency metrics']],
+['Financial Intelligence','Connects operations to money.','M4 20V10M10 20V4M16 20v-7M22 20H2',['Sales, costs and profitability','POS integration','Accounting integration']],
+['Predictive Analytics','Anticipates what may happen next.','M3 17l6-6 4 4 8-8M15 7h6v6',['Demand forecasting','Shortage prediction','Anomaly detection']],
+['AI Decision Support','Advises people; it does not replace them. Managers make the final call.','M9 18h6M10 22h4M12 2a7 7 0 00-4 13v1h8v-1a7 7 0 00-4-13z',['Inconsistency detection','Replenishment recommendations','Human review and approval']]];
+const li=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+$('#mods').innerHTML=mods.map(m=>`<article class="c"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${m[2]}"/></svg><h3>${m[0]}</h3><p>${m[1]}</p><details><summary>See capabilities</summary>${li(m[3])}</details></article>`).join('');
+const inds=[
+['Restaurants &amp; Cafes',['Recipe-based ingredient usage vs. actual stock','Kitchen waste and portion variance alerts','Peak-hour demand forecasts','POS sales linked to inventory']],
+['Manufacturing',['Camera-based unit counting on lines','Raw material to finished goods tracing','Bottleneck and downtime visibility','Production efficiency by shift']],
+['Retail &amp; Supermarkets',['Stock-out prediction and reorder suggestions','Shrinkage and discrepancy detection','Product and branch profitability','Expiry and slow-mover tracking']],
+['Hotels &amp; Hospitality',['Consumption tracking across kitchen, bar and rooms','Occupancy-informed supply forecasting','Housekeeping and amenity stock control','Department cost visibility']]];
+$('#ind').innerHTML=inds.map((x,i)=>`<button class="tab" aria-pressed="${!i}">${x[0]}</button>`).join('');
+const ind=i=>$('#indp').innerHTML=`<h3>${inds[i][0]}</h3>${li(inds[i][1])}`;tabs($('#ind'),ind);ind(0);
+const loop=[['Sold','What do sales records say left the business?'],['Consumed','Does ingredient or material use match what was sold?'],['Produced','Was the expected quantity actually made?'],['Remaining inventory','Does the stock on hand add up after sales, use and production?'],['Recorded activities','Do logs for waste, transfers and returns explain the gap?']];
+$('#loop').innerHTML=loop.map((x,i)=>`<button class="tab" aria-pressed="${!i}">${x[0]}</button>`).join('');
+const lp=i=>$('#loopp').innerHTML=`<h3>${loop[i][1]}</h3><p>Sold ⇄ Consumed ⇄ Produced ⇄ Remaining ⇄ Recorded. Mismatches are flagged for a person to review.</p>`;tabs($('#loop'),lp);lp(0);
+const menu=$('#menu'),bg=$('#burger');
+const setMenu=o=>{menu.classList.toggle('open',o);bg.setAttribute('aria-expanded',o)};
+bg.onclick=()=>setMenu(!menu.classList.contains('open'));
+menu.onclick=e=>{if(e.target.tagName==='A')setMenu(false)};
+const f=$('#f');
+function send(){if(!f.reportValidity())return;$('#done').textContent='Thank you, '+f.elements.name.value.trim()+'. Your inquiry passed the form check. This is a preview, so nothing has been sent or stored yet.';f.reset()}
+$('#send').onclick=send;f.onsubmit=e=>{e.preventDefault();send()};
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{rootMargin:'0px 0px -40px'});all('.r').forEach(e=>o.observe(e))}
+</script>
+</body>
+</html>
